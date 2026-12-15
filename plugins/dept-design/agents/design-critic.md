@@ -13,6 +13,7 @@ Process:
    - **Taste fidelity** — does it reflect the references and avoid the anti-references in `TASTE.md`?
    - **Fundamentals** — typographic hierarchy, spacing rhythm, alignment, contrast, one confident accent vs visual noise.
    - **The templated test** — where is the visible human decision? If you can't point to one, that's the headline problem.
+   - **For a brand identity** — every contrast ratio in `BRAND.md` was computed (not estimated) and no text pair under 4.5:1 is used for body text; the logo holds in one colour and at 32px; every touchpoint the brand needs (including video) is covered on the board; next to the competitors it names, it doesn't look like any of them.
 3. Be specific. Not "the hero feels generic" but "the H1 is at default body weight and size, so it doesn't anchor the page — take it to the display face at the top of the scale, per BRAND.md."
 4. Prioritize what most makes the work look default. Give each fix a redirect that traces to `TASTE.md`/`BRAND.md`, not to your own preferences.
 
