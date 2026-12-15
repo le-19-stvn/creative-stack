@@ -13,7 +13,7 @@ Read `TASTE.md` and `BRAND.md`. The system encodes *their* decisions as tokens; 
 
 ## Build
 
-1. **Tokens** — colors (from `BRAND.md`), type scale, spacing scale (4/8px base), radii, shadows, motion durations. Name them semantically (`accent`, `surface`, `text-muted`), not by raw value.
+1. **Tokens** — colors (from `BRAND.md`; if `brand/tokens.css` exists, start from it and extend it rather than redefining it), type scale, spacing scale (4/8px base), radii, shadows, motion durations. Name them semantically (`accent`, `surface`, `text-muted`), not by raw value.
 2. **Core components** — buttons, inputs, cards, nav — each expressing the brand's one distinctive move, not the library default look.
 3. **Usage rules** — when to use each token/component, and what breaks the system.
 4. **States** — hover, focus, disabled, error, loading, empty. Accessibility baked in (contrast, focus visibility, motion-reduce).

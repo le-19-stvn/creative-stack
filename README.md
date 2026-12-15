@@ -28,7 +28,7 @@ A small always-on core routes projects and enforces the taste layer. Everything 
 
 Plugin	Skills	Critic	Decided doc
 core	new-project · taste-layer · project-charter	slop-critic	TASTE.md · CLAUDE.md
-design	brand-identity · frontend-design · ui-system	design-critic	BRAND.md
+design	brand-identity · frontend-design · ui-system	design-critic	BRAND.md · brand/ (tokens, board)
 dev	tech-charter · feature-build · security-review	dev-critic	STACK.md
 marketing	positioning · copywriting · campaign-build · social-post	marketing-critic	POSITIONING.md
 content	content-strategy · content-piece	content-critic	CONTENT-STRATEGY.md

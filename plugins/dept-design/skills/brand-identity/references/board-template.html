@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!--
+  Brand board scaffold. Copy to brand/board.html next to brand/tokens.css, then replace every FILL comment.
+  It is a neutral frame: every colour, font and size comes from the brand tokens, never from this file.
+  Required tokens in tokens.css: --color-bg, --color-text, --color-accent, --color-accent-text,
+  --color-secondary, --color-neutral, --font-display, --font-text, --size-display, --size-h1,
+  --size-h2, --size-h3, --size-body, --size-small, --space, --radius, --ease, --dur-2.
+  Add or remove swatches, logo slots and applications to match the brand; keep the section order.
+-->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><!-- FILL: brand name --> — Brand board</title>
+<!-- FILL: font <link> tags (e.g. Google Fonts) -->
+<link rel="stylesheet" href="tokens.css">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--size-body)/1.55 var(--font-text); }
+  main { max-width: 1200px; margin: 0 auto; padding: calc(var(--space) * 10) calc(var(--space) * 6); }
+  section { padding-block: calc(var(--space) * 10); border-top: 1px solid var(--color-neutral); }
+  h1, h2 { font-family: var(--font-display); font-weight: 600; margin: 0; }
+  h1 { font-size: var(--size-display); line-height: 1.05; }
+  h2 { font-size: var(--size-h2); margin-bottom: calc(var(--space) * 5); }
+  .label { font-size: var(--size-small); text-transform: uppercase; letter-spacing: .08em; color: var(--color-secondary); }
+  .grid { display: grid; gap: calc(var(--space) * 4); grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  .swatch { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--color-neutral); }
+  .swatch .chip { height: 140px; display: flex; align-items: flex-end; padding: calc(var(--space) * 2); font-size: var(--size-h3); }
+  .swatch .meta { padding: calc(var(--space) * 2); font-size: var(--size-small); }
+  .specimen { display: grid; gap: calc(var(--space) * 3); }
+  .logo-slot { min-height: 220px; display: grid; place-items: center; border-radius: var(--radius); border: 1px solid var(--color-neutral); padding: calc(var(--space) * 4); }
+  .logo-slot.dark { background: var(--color-text); color: var(--color-bg); }
+  .logo-slot svg { max-width: 80%; height: auto; }
+  .apps { display: flex; flex-wrap: wrap; gap: calc(var(--space) * 4); align-items: flex-start; }
+  .app { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--color-neutral); position: relative; }
+  .app .frame { position: absolute; inset: 0; padding: calc(var(--space) * 3); display: flex; flex-direction: column; justify-content: space-between; }
+  .post { width: 320px; aspect-ratio: 1 / 1; }
+  .story { width: 200px; aspect-ratio: 9 / 16; }
+  .card { width: 340px; aspect-ratio: 85 / 55; }
+  .hero { width: 100%; aspect-ratio: 16 / 7; }
+  .endcard { width: 480px; aspect-ratio: 16 / 9; }
+  figcaption { font-size: var(--size-small); color: var(--color-secondary); margin-top: var(--space); }
+  @media (prefers-reduced-motion: no-preference) {
+    .swatch, .app { transition: transform var(--dur-2) var(--ease); }
+    .swatch:hover, .app:hover { transform: translateY(-4px); }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="label">Brand board · <!-- FILL: version and date --></p>
+    <h1><!-- FILL: brand name --></h1>
+    <p><!-- FILL: territory name and its one-line idea --></p>
+  </header>
+
+  <section aria-labelledby="colour">
+    <h2 id="colour">Colour</h2>
+    <div class="grid">
+      <!-- FILL: one .swatch per colour role. Ratios come from scripts/contrast.mjs, never estimated. -->
+      <div class="swatch">
+        <div class="chip" style="background: var(--color-bg); color: var(--color-text);">Aa</div>
+        <div class="meta"><strong><!-- name --></strong><br><!-- HEX · RGB --><br><!-- role, % of surface --><br><!-- text pairs and computed ratios --></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="type">
+    <h2 id="type">Typography</h2>
+    <div class="specimen">
+      <p class="label"><!-- FILL: display family, weights, licence --></p>
+      <p style="font: 600 var(--size-display)/1.05 var(--font-display); margin: 0;"><!-- FILL: a real headline in the brand voice --></p>
+      <p class="label"><!-- FILL: text family, weights, licence --></p>
+      <p style="max-width: 65ch; margin: 0;"><!-- FILL: a real paragraph (e.g. the 25-word boilerplate) --></p>
+      <!-- FILL: the scale, one line per token (display, h1, h2, h3, body, small) with its size -->
+    </div>
+  </section>
+
+  <section aria-labelledby="logo">
+    <h2 id="logo">Logo directions</h2>
+    <div class="grid">
+      <!-- FILL: one .logo-slot per version (primary, secondary, symbol, 32px favicon test), inline SVG.
+           Include a .logo-slot.dark for the reverse version. -->
+      <figure style="margin: 0;"><div class="logo-slot"><!-- svg --></div><figcaption><!-- version, concept --></figcaption></figure>
+      <figure style="margin: 0;"><div class="logo-slot dark"><!-- svg --></div><figcaption>Reverse</figcaption></figure>
+    </div>
+    <!-- FILL: clear space and minimum size diagram, plus the don'ts -->
+  </section>
+
+  <section aria-labelledby="graphic">
+    <h2 id="graphic">Graphic language and imagery</h2>
+    <!-- FILL: shapes, patterns, icon samples, and 2 or 3 image direction examples or prompts -->
+  </section>
+
+  <section aria-labelledby="motion">
+    <h2 id="motion">Motion and video</h2>
+    <!-- FILL: easing and durations; a CSS demo of the logo animation if video matters; lower third and end card rules -->
+  </section>
+
+  <section aria-labelledby="voice">
+    <h2 id="voice">Voice</h2>
+    <!-- FILL: traits with "write like this / not like this" pairs, taglines -->
+  </section>
+
+  <section aria-labelledby="applications">
+    <h2 id="applications">Applications</h2>
+    <div class="apps">
+      <!-- FILL: keep only the touchpoints chosen in round 1; build each with the system alone. -->
+      <figure style="margin: 0;"><div class="app post"><div class="frame"><!-- social post --></div></div><figcaption>Post 1080×1080</figcaption></figure>
+      <figure style="margin: 0;"><div class="app story"><div class="frame"><!-- story --></div></div><figcaption>Story 1080×1920</figcaption></figure>
+      <figure style="margin: 0;"><div class="app card"><div class="frame"><!-- business card --></div></div><figcaption>Business card 85×55 mm</figcaption></figure>
+      <figure style="margin: 0;"><div class="app endcard"><div class="frame"><!-- video end card --></div></div><figcaption>Video end card 16:9</figcaption></figure>
+      <figure style="margin: 0; width: 100%;"><div class="app hero"><div class="frame"><!-- website hero --></div></div><figcaption>Website hero</figcaption></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>
